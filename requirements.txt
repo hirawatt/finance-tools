@@ -128,7 +128,7 @@ protobuf==7.36.2
     # via
     #   streamlit
     #   yfinance
-pyarrow==26.0.0
+pyarrow==26.0.1
     # via
     #   finance-tools
     #   streamlit

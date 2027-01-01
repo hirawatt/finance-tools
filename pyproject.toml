@@ -12,7 +12,7 @@ dependencies = [
   # Kept as it's likely used by pandas for .xlsx files
   "openpyxl==3.1.5",
   # Required by streamlit
-  "pyarrow==26.0.0",
+  "pyarrow==26.0.1",
   # Portfolio analytics: quantstats powers the tearsheet/risk metrics,
   # yfinance supplies the daily price history, scipy underpins quantstats' stats.
   "quantstats==0.0.86",
